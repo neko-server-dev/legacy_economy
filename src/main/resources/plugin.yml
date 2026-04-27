@@ -1,0 +1,8 @@
+name: economy
+version: '1.0'
+main: com.rakku212.economy.Economy
+api-version: '1.21'
+commands:
+  economy:
+    description: Economy command
+    usage: /economy <give|take|set|show>
